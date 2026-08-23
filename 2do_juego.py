@@ -70,8 +70,3 @@ def juego_medio2():
     tiempo_total = tiempo_fin - tiempo_de_inicio
     print(f"Tiempo total: {tiempo_total} segundos")
 
-juego_medio2()
-
-print("Gato nuevo")
-
-print("Cambinuev000000oooooo")
