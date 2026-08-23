@@ -72,3 +72,5 @@ def juego_medio2():
 
 #gattooooooooooo
 #looooooooool
+
+print("gatoooooooo")
