@@ -34,3 +34,4 @@ def juego_medio1():
 juego_medio1()
 
 print("Juego modificado")
+
