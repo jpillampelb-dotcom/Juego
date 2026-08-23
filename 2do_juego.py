@@ -71,3 +71,5 @@ def juego_medio2():
     print(f"Tiempo total: {tiempo_total} segundos")
 
 juego_medio2()
+
+print("Gato nuevo")
