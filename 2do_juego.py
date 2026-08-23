@@ -74,4 +74,4 @@ juego_medio2()
 
 print("Gato nuevo")
 
-print("Cambio nuevo")
+print("Cambio nuev000000o")
