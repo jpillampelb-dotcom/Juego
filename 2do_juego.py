@@ -73,3 +73,5 @@ def juego_medio2():
 juego_medio2()
 
 print("Gato nuevo")
+
+print("Cambio nuevo")
