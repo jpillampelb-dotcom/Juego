@@ -32,3 +32,5 @@ def juego_medio1():
             break  
 
 juego_medio1()
+
+print("Juego modificado")
