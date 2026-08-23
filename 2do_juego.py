@@ -70,3 +70,4 @@ def juego_medio2():
     tiempo_total = tiempo_fin - tiempo_de_inicio
     print(f"Tiempo total: {tiempo_total} segundos")
 
+#gattooooooooooo
